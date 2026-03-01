@@ -1,0 +1,4 @@
+interface:
+  display_name: "DuploCloud Import"
+  short_description: "Convert migrated EC2 instances to AMIs and import into DuploCloud"
+  default_prompt: "Use $duplocloud-import to convert migrated EC2 instances to AMIs and launch them in DuploCloud."
